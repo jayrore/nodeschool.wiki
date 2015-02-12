@@ -1,0 +1,9 @@
+Chuy:
+
+Took a look on the code implementation. It's very simplistic and basic implementation of promises no more than 3 lines long, there isn't something meaningful to review and it really doesn't take a lot of time to complete. Promises by themselves are very simple. It would be great to actually apply promises on something functional, one common application is to make a synchronous method asynchronous thanks to promises, another is to control the flow of application thanks to nested promises (but that gets confusing quickly).
+
+One of the weaknesses noted during the interview process was that the programing skills shown during the pair programming were too basic, something that can be retrieved from just reading the demo or the basic library guides. I suggest to work on refining the skills in the sense of developing more complex implementations, for example, in case of promises, find a way to solve a real problem using promises, or if using express, implement middlewares to develop requests filters and create configurable middlewares using closures.
+
+The steps taking forward, in order to get better with the node stack, is to build something meaningful. A platform that does something, a module, or become a contributor for an existing module. You can still use the resources in http://nodeschool.io to get familiar with a library, but use that knowledge to apply that into something functional.
+
+The thing is, it's easy to read up the guide or baby steps of a library or a whole stack and make a script here and there, but it's a different thing to build something meaningful using those libraries. Not sure if that makes sense.
